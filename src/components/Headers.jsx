@@ -194,7 +194,7 @@ const Headers = () => {
                 <strong>Disclaimer</strong>
               </p>
               <p>
-              The success of any portfolio or trading strategy depends on various factors, including market conditions,
+              The Success of any portfolio or trading strategy depends on various factors, including market conditions,
               risk management, and financial planning. Individual results may vary based on personal understanding,
               decision-making, and psychological resilience in trading. It is important to conduct thorough research 
               and exercise caution when making financial decisions.
