@@ -13,7 +13,7 @@ const Robotics = () => {
       <div className="robotics-section-right">
         <h1>Robotics</h1>
         <p>
-          At Infyss, we lead the way in developing advanced robotics solutions that revolutionize industries and transform the future. 
+          At infyss, we lead the way in developing advanced robotics solutions that revolutionize industries and transform the future. 
           Our expertise spans cutting-edge automation, AI-driven robotics, and intelligent systems designed to optimize operations 
           and enhance productivity. From industrial automation to smart robots for specialized tasks, Infyss delivers innovative 
           solutions that are reliable, efficient, and scalable. Experience the power of robotics tailored to your unique requirements 
